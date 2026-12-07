@@ -1,0 +1,9 @@
+id,customer,topic,status,priority,summary
+101,Acme,billing,open,urgent,"Invoice download fails, customer needs it today"
+102,Beacon,billing,open,routine,Invoice date filter is confusing
+103,Cedar,signin,open,urgent,All users cannot sign in and there is no workaround
+104,Delta,billing,closed,routine,Invoice label corrected
+105,Ember,signin,open,urgent,Invited user cannot sign in but password reset works
+106,Fir,exports,open,routine,Add a CSV export option
+107,Grove,billing,open,urgent,Invoice export is missing the latest period
+108,Hazel,exports,resolved,routine,Export filename clarified

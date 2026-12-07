@@ -1,0 +1,23 @@
+{
+  "name": "mastra-railway-tickets",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "build": "mastra build",
+    "start": "node .mastra/output/index.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mastra/core": "1.87.0",
+    "@mastra/memory": "1.42.0",
+    "@mastra/pg": "1.39.0",
+    "@mastra/railway": "0.10.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "mastra": "1.41.0",
+    "typescript": "5.9.3"
+  }
+}
